@@ -1,0 +1,28 @@
+{
+  "name": "@anthropic-tools/mcp-xlsx-analyzer",
+  "version": "1.0.0",
+  "description": "MCP server for analyzing XLSX/CSV files — reads data, formulas, and styles",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-xlsx-analyzer": "src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "mcp",
+    "xlsx",
+    "excel",
+    "csv",
+    "spreadsheet"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
